@@ -1,6 +1,6 @@
 # Flighter
 
-A personal, mobile-first flight-schedule search app for Delta non-rev trip planning. It displays published schedules only; it does not provide non-rev seat availability, live flight status, delay updates, or gate information.
+A personal, mobile-first flight-schedule search app for Delta trip planning. It displays published schedules only; it does not provide live flight status, delay updates, or gate information.
 
 ## Features
 
@@ -15,7 +15,7 @@ A personal, mobile-first flight-schedule search app for Delta non-rev trip plann
 - Display airport names and cities from a bundled airport reference dataset
 - Show scheduled block time and, for connections, total elapsed time and layover
 
-Flight Info results request scheduled passenger flights and operating-carrier records only. The app includes Delta-operated flights and the currently allowed Delta Connection operators Endeavor Air, Republic Airways, and SkyWest; other DL-number codeshares are excluded. Regional operator details are shown on the flight tile. Connection schedules are one-stop patterns supplied by OAG Connections; this version does not build itineraries with two or more connections. Times are local to the corresponding airport. Confirm schedules and non-rev availability with Delta.
+Flight Info results request scheduled passenger flights and operating-carrier records only. The app includes Delta-operated flights and the currently allowed Delta Connection operators Endeavor Air, Republic Airways, and SkyWest; other DL-number codeshares are excluded. Regional operator details are shown on the flight tile. Connection schedules are one-stop patterns supplied by OAG Connections; this version does not build itineraries with two or more connections. Times are local to the corresponding airport. 
 
 Departure and arrival time filters are entered in 24-hour local time at the relevant airport. Flight Info accepts date/time ranges, which the app uses to narrow the upstream schedule request and then applies the exact clock filter locally. The Connections API has no departure/arrival clock filter, so those results are filtered locally after the Connections request. **Past SKD** uses OAG's UTC timestamp when available; for Connections records, which only provide local times, it compares against the device's local clock. It does not mean the flight has departed or is delayed, since live status is not included.
 
