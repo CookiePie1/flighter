@@ -1,0 +1,3 @@
+APP_PASSWORD=replace-with-a-long-random-passphrase
+OAG_FLIGHT_INFO_API_KEY=your_flight_info_subscription_key
+OAG_CONNECTIONS_API_KEY=your_connections_subscription_key

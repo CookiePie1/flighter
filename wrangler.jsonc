@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flighter-api",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-29",
+  "vars": {
+    "ALLOWED_ORIGIN": "https://cookiepie1.github.io"
+  }
+}
