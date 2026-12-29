@@ -4,6 +4,6 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-29",
   "vars": {
-    "ALLOWED_ORIGIN": "https://cookiepie1.github.io"
+    "ALLOWED_ORIGIN": "https://cookiepie1.github.io/flighter/"
   }
 }
